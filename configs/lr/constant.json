@@ -1,0 +1,5 @@
+{
+  "lr_method": "constant",
+  "init_lr": 0.1,
+  "epochs": 300
+}

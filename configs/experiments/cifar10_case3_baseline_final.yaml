@@ -1,0 +1,14 @@
+dataset: cifar10
+model: resnet18_cifar
+mode: case3
+experiment_step: baseline-final
+
+epochs: 300
+seeds: [1, 2]
+
+deterministic: true
+cuda_device: 0
+gnorm_every: 1
+
+selection_file: results/production/cifar10/case3/baseline-selection/run_001/best.yaml
+results_dir: results/production/cifar10/case3/baseline-final/run_001

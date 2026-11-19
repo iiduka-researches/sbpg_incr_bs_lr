@@ -1,0 +1,17 @@
+dataset: cifar10
+model: resnet18_cifar
+mode: case4
+experiment_step: sbpg
+
+epochs: 300
+seeds: [0, 1, 2]
+
+bs_schedule: exponential
+
+deterministic: true
+cuda_device: 0
+gnorm_every: 1
+delta: 0.01
+sbpg_solver: vectorized
+
+results_dir: results/production/cifar10/case4/sbpg/run_001

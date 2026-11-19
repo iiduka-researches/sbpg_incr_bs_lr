@@ -1,0 +1,15 @@
+dataset: cifar100
+model: resnet18_cifar
+mode: case1
+experiment_step: sbpg
+
+epochs: 300
+seeds: [0, 1, 2]
+
+deterministic: true
+cuda_device: 0
+gnorm_every: 1
+delta: 0.01
+sbpg_solver: vectorized
+
+results_dir: results/production/cifar100/case1/sbpg/run_001

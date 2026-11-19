@@ -1,0 +1,13 @@
+dataset: cifar100
+model: resnet18_cifar
+mode: case4
+experiment_step: baseline-selection
+
+epochs: 300
+seeds: [0]
+
+deterministic: true
+cuda_device: 0
+gnorm_every: 1
+
+results_dir: results/production/cifar100/case4/baseline-selection/run_001

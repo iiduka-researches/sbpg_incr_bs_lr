@@ -1,0 +1,5 @@
+{
+  "lr_method": "diminishing",
+  "init_lr": 0.1,
+  "epochs": 300
+}
